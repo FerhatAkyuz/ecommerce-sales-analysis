@@ -1,0 +1,1009 @@
+{
+  "kpis": {
+    "gmv": 15683706.74,
+    "orders": 97905,
+    "customers": 94703,
+    "aov": 160.193113,
+    "aov_median": 105.28,
+    "items_per_order": 1.141433,
+    "freight_share": 0.142452,
+    "repeat_rate": 0.030348,
+    "yoy_jan_aug": 1.40368,
+    "review_mean": 4.117321,
+    "bad_review_rate": 0.138447,
+    "late_rate": 0.067888,
+    "delivery_median": 10.209988,
+    "promised_median": 23.215428,
+    "early_median": 12.0,
+    "sellers": 3020,
+    "states": 27
+  },
+  "quality": {
+    "orders": 99441,
+    "customers_unique": 96096,
+    "items": 112650,
+    "reviews": 99224,
+    "payments": 103886,
+    "categories": 71,
+    "sellers": 3095,
+    "products": 32951,
+    "status_counts": {
+      "delivered": 96478,
+      "shipped": 1107,
+      "canceled": 625,
+      "unavailable": 609,
+      "invoiced": 314,
+      "processing": 301,
+      "created": 5,
+      "approved": 2
+    },
+    "orders_without_items": 775,
+    "orders_without_payment": 1,
+    "orders_without_review": 768,
+    "duplicate_reviews": 551,
+    "products_without_category": 610,
+    "delivered_before_purchase": 0,
+    "delivered_missing_date": 8,
+    "missing_distance": 1265,
+    "payment_mismatch_gt_1brl": 249,
+    "geo_rows": 1000163,
+    "geo_outside_brazil": 42
+  },
+  "monthly": [
+    {
+      "month": "2017-01",
+      "orders": 787,
+      "gmv": 136943.46,
+      "aov": 174.006938,
+      "review": 4.092664,
+      "late": 0.029333
+    },
+    {
+      "month": "2017-02",
+      "orders": 1718,
+      "gmv": 283561.69,
+      "aov": 165.05337,
+      "review": 4.102459,
+      "late": 0.029643
+    },
+    {
+      "month": "2017-03",
+      "orders": 2617,
+      "gmv": 425617.96,
+      "aov": 162.635827,
+      "review": 4.13164,
+      "late": 0.045562
+    },
+    {
+      "month": "2017-04",
+      "orders": 2377,
+      "gmv": 405848.61,
+      "aov": 170.739844,
+      "review": 4.066525,
+      "late": 0.065567
+    },
+    {
+      "month": "2017-05",
+      "orders": 3640,
+      "gmv": 582710.83,
+      "aov": 160.085393,
+      "review": 4.17665,
+      "late": 0.029901
+    },
+    {
+      "month": "2017-06",
+      "orders": 3205,
+      "gmv": 499652.24,
+      "aov": 155.897735,
+      "review": 4.17636,
+      "late": 0.030303
+    },
+    {
+      "month": "2017-07",
+      "orders": 3946,
+      "gmv": 578753.73,
+      "aov": 146.668457,
+      "review": 4.226541,
+      "late": 0.027893
+    },
+    {
+      "month": "2017-08",
+      "orders": 4272,
+      "gmv": 661903.52,
+      "aov": 154.939963,
+      "review": 4.268333,
+      "late": 0.029096
+    },
+    {
+      "month": "2017-09",
+      "orders": 4227,
+      "gmv": 717102.72,
+      "aov": 169.648148,
+      "review": 4.221745,
+      "late": 0.043855
+    },
+    {
+      "month": "2017-10",
+      "orders": 4547,
+      "gmv": 764756.03,
+      "aov": 168.189142,
+      "review": 4.173614,
+      "late": 0.04176
+    },
+    {
+      "month": "2017-11",
+      "orders": 7421,
+      "gmv": 1172191.68,
+      "aov": 157.956027,
+      "review": 3.949321,
+      "late": 0.12404
+    },
+    {
+      "month": "2017-12",
+      "orders": 5618,
+      "gmv": 861526.77,
+      "aov": 153.351152,
+      "review": 4.04046,
+      "late": 0.074551
+    },
+    {
+      "month": "2018-01",
+      "orders": 7187,
+      "gmv": 1101920.01,
+      "aov": 153.321276,
+      "review": 4.067499,
+      "late": 0.057009
+    },
+    {
+      "month": "2018-02",
+      "orders": 6624,
+      "gmv": 979486.16,
+      "aov": 147.869287,
+      "review": 3.859121,
+      "late": 0.141266
+    },
+    {
+      "month": "2018-03",
+      "orders": 7168,
+      "gmv": 1152656.99,
+      "aov": 160.805942,
+      "review": 3.76358,
+      "late": 0.189633
+    },
+    {
+      "month": "2018-04",
+      "orders": 6919,
+      "gmv": 1156248.89,
+      "aov": 167.112139,
+      "review": 4.169897,
+      "late": 0.045013
+    },
+    {
+      "month": "2018-05",
+      "orders": 6833,
+      "gmv": 1145686.46,
+      "aov": 167.669612,
+      "review": 4.210472,
+      "late": 0.065639
+    },
+    {
+      "month": "2018-06",
+      "orders": 6145,
+      "gmv": 1020381.9,
+      "aov": 166.050757,
+      "review": 4.287792,
+      "late": 0.011647
+    },
+    {
+      "month": "2018-07",
+      "orders": 6233,
+      "gmv": 1039783.58,
+      "aov": 166.819121,
+      "review": 4.289754,
+      "late": 0.033788
+    },
+    {
+      "month": "2018-08",
+      "orders": 6421,
+      "gmv": 996973.51,
+      "aov": 155.267639,
+      "review": 4.287947,
+      "late": 0.06188
+    }
+  ],
+  "categories_top15": [
+    {
+      "category": "Sağlık ve güzellik",
+      "revenue": 1251145.54,
+      "share": 0.093025,
+      "growth": 2.111651,
+      "review": 4.154129,
+      "late": 0.075568
+    },
+    {
+      "category": "Saat ve hediyelik",
+      "revenue": 1194824.97,
+      "share": 0.088838,
+      "growth": 2.433637,
+      "review": 4.027726,
+      "late": 0.0721
+    },
+    {
+      "category": "Ev tekstili",
+      "revenue": 1035485.07,
+      "share": 0.07699,
+      "growth": 1.070378,
+      "review": 3.901698,
+      "late": 0.070352
+    },
+    {
+      "category": "Spor ve eğlence",
+      "revenue": 977728.77,
+      "share": 0.072696,
+      "growth": 1.360596,
+      "review": 4.121917,
+      "late": 0.063235
+    },
+    {
+      "category": "Bilgisayar aksesuarı",
+      "revenue": 902922.7,
+      "share": 0.067134,
+      "growth": 1.287539,
+      "review": 3.950628,
+      "late": 0.064867
+    },
+    {
+      "category": "Mobilya ve dekor",
+      "revenue": 721584.27,
+      "share": 0.053651,
+      "growth": 1.137047,
+      "review": 3.922303,
+      "late": 0.070908
+    },
+    {
+      "category": "Ev gereçleri",
+      "revenue": 625538.73,
+      "share": 0.04651,
+      "growth": 2.032717,
+      "review": 4.072897,
+      "late": 0.050125
+    },
+    {
+      "category": "İlginç ürünler",
+      "revenue": 619724.39,
+      "share": 0.046078,
+      "growth": 0.088724,
+      "review": 4.158246,
+      "late": 0.058475
+    },
+    {
+      "category": "Otomotiv",
+      "revenue": 585177.48,
+      "share": 0.043509,
+      "growth": 1.702196,
+      "review": 4.078998,
+      "late": 0.070443
+    },
+    {
+      "category": "Bahçe aletleri",
+      "revenue": 479650.06,
+      "share": 0.035663,
+      "growth": 0.492116,
+      "review": 4.055931,
+      "late": 0.065681
+    },
+    {
+      "category": "Oyuncak",
+      "revenue": 475702.04,
+      "share": 0.035369,
+      "growth": 0.417764,
+      "review": 4.180035,
+      "late": 0.06392
+    },
+    {
+      "category": "Bebek",
+      "revenue": 408941.03,
+      "share": 0.030406,
+      "growth": 2.64129,
+      "review": 4.029265,
+      "late": 0.077078
+    },
+    {
+      "category": "Parfüm",
+      "revenue": 391770.21,
+      "share": 0.029129,
+      "growth": 0.432873,
+      "review": 4.175945,
+      "late": 0.065539
+    },
+    {
+      "category": "Telefon",
+      "revenue": 322082.46,
+      "share": 0.023947,
+      "growth": 1.959116,
+      "review": 3.953421,
+      "late": 0.069652
+    },
+    {
+      "category": "Ofis mobilyası",
+      "revenue": 272279.82,
+      "share": 0.020245,
+      "growth": 0.863127,
+      "review": 3.497905,
+      "late": 0.080024
+    }
+  ],
+  "states": [
+    {
+      "state": "AC",
+      "orders": 81,
+      "share": 0.001254,
+      "delivery_median": 18.356528,
+      "late": 0.0375,
+      "review": 4.049383
+    },
+    {
+      "state": "AL",
+      "orders": 409,
+      "share": 0.006127,
+      "delivery_median": 22.329381,
+      "late": 0.214646,
+      "review": 3.76601
+    },
+    {
+      "state": "AM",
+      "orders": 147,
+      "share": 0.001775,
+      "delivery_median": 25.875139,
+      "late": 0.027586,
+      "review": 4.22069
+    },
+    {
+      "state": "AP",
+      "orders": 68,
+      "share": 0.001037,
+      "delivery_median": 24.347025,
+      "late": 0.029851,
+      "review": 4.19403
+    },
+    {
+      "state": "BA",
+      "orders": 3340,
+      "share": 0.038633,
+      "delivery_median": 16.913194,
+      "late": 0.121734,
+      "review": 3.884277
+    },
+    {
+      "state": "CE",
+      "orders": 1316,
+      "share": 0.017379,
+      "delivery_median": 18.170833,
+      "late": 0.138256,
+      "review": 3.876817
+    },
+    {
+      "state": "DF",
+      "orders": 2114,
+      "share": 0.022324,
+      "delivery_median": 11.360747,
+      "late": 0.056895,
+      "review": 4.089354
+    },
+    {
+      "state": "ES",
+      "orders": 2014,
+      "share": 0.020532,
+      "delivery_median": 13.632922,
+      "late": 0.10743,
+      "review": 4.054353
+    },
+    {
+      "state": "GO",
+      "orders": 1990,
+      "share": 0.02164,
+      "delivery_median": 13.949722,
+      "late": 0.065641,
+      "review": 4.068791
+    },
+    {
+      "state": "MA",
+      "orders": 732,
+      "share": 0.009544,
+      "delivery_median": 19.182963,
+      "late": 0.175316,
+      "review": 3.777473
+    },
+    {
+      "state": "MG",
+      "orders": 11457,
+      "share": 0.117169,
+      "delivery_median": 10.305891,
+      "late": 0.045852,
+      "review": 4.166462
+    },
+    {
+      "state": "MS",
+      "orders": 708,
+      "share": 0.008663,
+      "delivery_median": 13.943796,
+      "late": 0.097004,
+      "review": 4.13881
+    },
+    {
+      "state": "MT",
+      "orders": 900,
+      "share": 0.011828,
+      "delivery_median": 16.116088,
+      "late": 0.059887,
+      "review": 4.111982
+    },
+    {
+      "state": "PA",
+      "orders": 965,
+      "share": 0.013785,
+      "delivery_median": 21.066678,
+      "late": 0.112527,
+      "review": 3.860294
+    },
+    {
+      "state": "PB",
+      "orders": 530,
+      "share": 0.008955,
+      "delivery_median": 18.15217,
+      "late": 0.104651,
+      "review": 4.024809
+    },
+    {
+      "state": "PE",
+      "orders": 1636,
+      "share": 0.020361,
+      "delivery_median": 15.702766,
+      "late": 0.096408,
+      "review": 4.020383
+    },
+    {
+      "state": "PI",
+      "orders": 489,
+      "share": 0.006855,
+      "delivery_median": 16.278623,
+      "late": 0.138947,
+      "review": 3.933884
+    },
+    {
+      "state": "PR",
+      "orders": 4962,
+      "share": 0.050479,
+      "delivery_median": 10.422361,
+      "late": 0.040587,
+      "review": 4.212115
+    },
+    {
+      "state": "RJ",
+      "orders": 12654,
+      "share": 0.134251,
+      "delivery_median": 12.036076,
+      "late": 0.121446,
+      "review": 3.905425
+    },
+    {
+      "state": "RN",
+      "orders": 478,
+      "share": 0.006441,
+      "delivery_median": 16.04713,
+      "late": 0.093617,
+      "review": 4.105485
+    },
+    {
+      "state": "RO",
+      "orders": 246,
+      "share": 0.003661,
+      "delivery_median": 17.582361,
+      "late": 0.028807,
+      "review": 4.130612
+    },
+    {
+      "state": "RR",
+      "orders": 43,
+      "share": 0.000621,
+      "delivery_median": 25.131105,
+      "late": 0.125,
+      "review": 3.697674
+    },
+    {
+      "state": "RS",
+      "orders": 5395,
+      "share": 0.055703,
+      "delivery_median": 13.173275,
+      "late": 0.06101,
+      "review": 4.155535
+    },
+    {
+      "state": "SC",
+      "orders": 3590,
+      "share": 0.038608,
+      "delivery_median": 13.007176,
+      "late": 0.082273,
+      "review": 4.099944
+    },
+    {
+      "state": "SE",
+      "orders": 342,
+      "share": 0.004635,
+      "delivery_median": 17.927917,
+      "late": 0.153614,
+      "review": 3.829912
+    },
+    {
+      "state": "SP",
+      "orders": 41021,
+      "share": 0.373842,
+      "delivery_median": 7.20397,
+      "late": 0.044976,
+      "review": 4.212134
+    },
+    {
+      "state": "TO",
+      "orders": 278,
+      "share": 0.003896,
+      "delivery_median": 15.865885,
+      "late": 0.09854,
+      "review": 4.111913
+    }
+  ],
+  "delay_response": [
+    {
+      "bin": "15+ gün erken",
+      "n": 34526,
+      "score": 4.324972,
+      "bad": 0.090048
+    },
+    {
+      "bin": "10–15 erken",
+      "n": 26744,
+      "score": 4.323998,
+      "bad": 0.086786
+    },
+    {
+      "bin": "5–10 erken",
+      "n": 20027,
+      "score": 4.256154,
+      "bad": 0.095921
+    },
+    {
+      "bin": "0–5 erken",
+      "n": 7885,
+      "score": 4.120609,
+      "bad": 0.113633
+    },
+    {
+      "bin": "1–3 gün geç",
+      "n": 1851,
+      "score": 3.290654,
+      "bad": 0.321448
+    },
+    {
+      "bin": "4–7 geç",
+      "n": 1748,
+      "score": 2.102975,
+      "bad": 0.676773
+    },
+    {
+      "bin": "8–14 geç",
+      "n": 1446,
+      "score": 1.670816,
+      "bad": 0.801521
+    },
+    {
+      "bin": "15+ geç",
+      "n": 1333,
+      "score": 1.724681,
+      "bad": 0.783196
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Uykudaki değerli",
+      "customers": 20903,
+      "revenue": 6255594.86,
+      "recency": 311.0,
+      "monetary": 207.28,
+      "cust_share": 0.220722,
+      "rev_share": 0.398859
+    },
+    {
+      "segment": "Yeni ve değerli",
+      "customers": 14694,
+      "revenue": 4452262.36,
+      "recency": 95.0,
+      "monetary": 204.515,
+      "cust_share": 0.155159,
+      "rev_share": 0.283878
+    },
+    {
+      "segment": "Kayıp",
+      "customers": 22748,
+      "revenue": 1654885.49,
+      "recency": 385.0,
+      "monetary": 70.17,
+      "cust_share": 0.240204,
+      "rev_share": 0.105516
+    },
+    {
+      "segment": "Yeni",
+      "customers": 22153,
+      "revenue": 1618597.05,
+      "recency": 93.0,
+      "monetary": 69.85,
+      "cust_share": 0.233921,
+      "rev_share": 0.103202
+    },
+    {
+      "segment": "Ara grup",
+      "customers": 11331,
+      "revenue": 816138.96,
+      "recency": 220.0,
+      "monetary": 68.12,
+      "cust_share": 0.119648,
+      "rev_share": 0.052037
+    },
+    {
+      "segment": "Sadık",
+      "customers": 1855,
+      "revenue": 586980.59,
+      "recency": 133.0,
+      "monetary": 233.4,
+      "cust_share": 0.019588,
+      "rev_share": 0.037426
+    },
+    {
+      "segment": "Kaybedilmekte olan sadık",
+      "customers": 1019,
+      "revenue": 299247.43,
+      "recency": 368.0,
+      "monetary": 210.29,
+      "cust_share": 0.01076,
+      "rev_share": 0.01908
+    }
+  ],
+  "seller_gini": 0.789911,
+  "tests": [
+    {
+      "id": "H1",
+      "hypothesis": "Geciken siparişler daha düşük puan alır",
+      "test": "Mann–Whitney U",
+      "statistic": 102901001.5,
+      "p_value": 0.0,
+      "effect_name": "Cliff's δ",
+      "effect": -0.638184,
+      "effect_ci": null,
+      "n": 95560,
+      "interpretation": "Ortalama puan geciken siparişlerde 2,27, zamanında gelenlerde 4,29 (Cliff's δ = -0,64, büyük etki). Kötü yorum (1–2 yıldız) oranı %9,2 → %62,4: 53,2 puan artış (%95 bootstrap GA 51,9–54,4).",
+      "p_holm": 0.0,
+      "extra": {
+        "mean_late": 2.270618,
+        "mean_on_time": 4.291157,
+        "bad_late": 0.624177,
+        "bad_on_time": 0.092474,
+        "rd": 0.531703,
+        "rd_ci": [
+          0.519011,
+          0.543588
+        ]
+      }
+    },
+    {
+      "id": "H2",
+      "hypothesis": "Gecikmenin etkisi aynı satıcının siparişleri içinde de görülür",
+      "test": "Satıcı sabit etkili DOM, kümeli SH",
+      "statistic": 72.519648,
+      "p_value": 0.0,
+      "effect_name": "kötü yorum olasılığı farkı",
+      "effect": 0.519565,
+      "effect_ci": [
+        0.505523,
+        0.533607
+      ],
+      "n": 85199,
+      "interpretation": "Aynı satıcının siparişleri arasında gecikme, kötü yorum olasılığını 52,0 puan artırıyor (%95 GA 50,6–53,4; 1201 satıcı). Saf karşılaştırmada fark 53,0 puan. Etkinin neredeyse tamamı satıcılar arası farklardan değil, gecikmenin kendisinden geliyor: kötü satıcılar daha çok geciktiriyor diye açıklanamaz.",
+      "p_holm": 0.0,
+      "extra": {
+        "naive": 0.529934,
+        "sellers": 1201
+      }
+    },
+    {
+      "id": "H3",
+      "hypothesis": "Birden çok satıcıdan gelen siparişler, zamanında teslim edilse bile daha kötü puan alır",
+      "test": "Lojistik regresyon (HC3)",
+      "statistic": 20.242394,
+      "p_value": 0.0,
+      "effect_name": "odds oranı",
+      "effect": 3.66318,
+      "effect_ci": [
+        3.230449,
+        4.153877
+      ],
+      "n": 89182,
+      "interpretation": "Zamanında teslim edilen siparişlerde kötü yorum oranı tek satıcılı siparişlerde %8,7, çok satıcılı siparişlerde %46,9. Kalem sayısı, tutar ve teslim süresi kontrol edildiğinde odds oranı 3,66 (%95 GA 3,23–4,15). Olası açıklama: siparişin parçaları ayrı kargolarla, farklı günlerde geliyor; müşteri ilk paketi aldığında siparişi eksik sanıyor.",
+      "p_holm": 0.0,
+      "extra": {
+        "rate_multi": 0.4687,
+        "rate_single": 0.087143,
+        "n_multi": 1246
+      }
+    },
+    {
+      "id": "H4",
+      "hypothesis": "Mesafe teslim süresini ve kargo payını artırır",
+      "test": "Log-log OLS (HC3)",
+      "statistic": 101.434433,
+      "p_value": 0.0,
+      "effect_name": "esneklik",
+      "effect": 0.205964,
+      "effect_ci": [
+        0.201984,
+        0.209943
+      ],
+      "n": 95703,
+      "interpretation": "Mesafe iki katına çıktığında teslim süresi %15 uzuyor (esneklik 0,206, %95 GA 0,202–0,210; Spearman ρ = 0,54). Aynı eyalet içi gönderiler, mesafe sabitken %23 daha hızlı. Kargo ücretinin sepet içindeki payı da mesafeyle artıyor (esneklik 0,094).",
+      "p_holm": 0.0,
+      "extra": {
+        "same_state_coef": -0.26609,
+        "freight_elasticity": 0.093725,
+        "spearman": 0.543644
+      }
+    },
+    {
+      "id": "H5",
+      "hypothesis": "Black Friday sipariş sayısını olağan seviyenin üstüne çıkarır",
+      "test": "Poisson oran testi",
+      "statistic": 40.587046,
+      "p_value": 0.0,
+      "effect_name": "oran (gözlenen / beklenen)",
+      "effect": 7.510467,
+      "effect_ci": [
+        6.813651,
+        8.278545
+      ],
+      "n": 1787,
+      "interpretation": "24 Kasım 2017'de 1.166 sipariş geldi; önceki dört cumanın ortalaması 155: 7,5 kat (%95 GA 6,8–8,3). Black Friday haftası (±3 gün) toplamı da önceki haftaların 2,8 katı.",
+      "p_holm": 0.0,
+      "extra": {
+        "observed": 1166,
+        "expected": 155.25,
+        "week_ratio": 2.84732
+      }
+    },
+    {
+      "id": "H6",
+      "hypothesis": "Sepet tutarı büyüdükçe taksit sayısı artar",
+      "test": "Spearman ρ",
+      "statistic": 0.459895,
+      "p_value": 0.0,
+      "effect_name": "ρ",
+      "effect": 0.459895,
+      "effect_ci": [
+        0.454487,
+        0.466496
+      ],
+      "n": 73886,
+      "interpretation": "Kredi kartıyla yapılan ödemelerde tek çekim payı yalnızca %32. Tutar ile taksit sayısı arasındaki sıra korelasyonu ρ = 0,46 (%95 GA 0,45–0,47). 500 R$ üstü sepetlerde medyan taksit 8. Brezilya'da faizsiz taksit (parcelado sem juros) alışverişin olağan biçimi.",
+      "p_holm": 0.0,
+      "extra": {
+        "single_share": 0.320399
+      }
+    },
+    {
+      "id": "H7",
+      "hypothesis": "Rio de Janeiro'ya giden siparişler, mesafe ve vaat edilen süre sabitken bile daha sık gecikir",
+      "test": "Lojistik regresyon (ay sabit etkili)",
+      "statistic": 29.66345,
+      "p_value": 0.0,
+      "effect_name": "odds oranı",
+      "effect": 2.646591,
+      "effect_ci": [
+        2.481752,
+        2.822377
+      ],
+      "n": 95703,
+      "interpretation": "RJ'de gecikme oranı %12,1, diğer eyaletlerde %6,0. Mesafe, vaat edilen teslim süresi ve ay kontrol edildiğinde RJ'nin gecikme odds'u 2,65 kat (%95 GA 2,48–2,82). Fark uzaklıkla açıklanmıyor; mesafe dışı bir etkenin (ör. şehir içi dağıtım koşulları) rol oynadığını düşündürüyor.",
+      "p_holm": 0.0,
+      "extra": {
+        "late_rj": 0.121472,
+        "late_other": 0.059872,
+        "near_by_state": {
+          "ES": 0.1095,
+          "MG": 0.0467,
+          "PR": 0.041,
+          "RJ": 0.1314,
+          "SC": 0.0878
+        }
+      }
+    }
+  ],
+  "model": {
+    "n_train": 63723,
+    "n_test": 25680,
+    "rate_train": 0.079673,
+    "rate_test": 0.039681,
+    "best": "Lojistik regresyon",
+    "reports": [
+      {
+        "name": "Referans: eyaletin geçmiş gecikme oranı",
+        "roc_auc": 0.61834,
+        "pr_auc": 0.060211,
+        "precision_top10": 0.058411,
+        "recall_top10": 0.147203,
+        "lift_top10": 1.472031,
+        "brier": 0.039744
+      },
+      {
+        "name": "Lojistik regresyon",
+        "roc_auc": 0.732222,
+        "pr_auc": 0.109575,
+        "precision_top10": 0.119938,
+        "recall_top10": 0.302257,
+        "lift_top10": 3.022571,
+        "brier": 0.046113
+      },
+      {
+        "name": "Gradyan artırma (HistGB)",
+        "roc_auc": 0.725977,
+        "pr_auc": 0.101001,
+        "precision_top10": 0.126947,
+        "recall_top10": 0.319921,
+        "lift_top10": 3.199215,
+        "brier": 0.046246
+      }
+    ],
+    "importance": [
+      {
+        "feature": "promised_days",
+        "label": "Vaat edilen süre",
+        "mean": 0.041268,
+        "std": 0.00273
+      },
+      {
+        "feature": "customer_state",
+        "label": "Müşteri eyaleti",
+        "mean": 0.020517,
+        "std": 0.003799
+      },
+      {
+        "feature": "seller_hist_late",
+        "label": "Satıcının geçmiş gecikme oranı",
+        "mean": 0.019154,
+        "std": 0.001099
+      },
+      {
+        "feature": "log_distance",
+        "label": "Mesafe",
+        "mean": 0.016622,
+        "std": 0.00326
+      },
+      {
+        "feature": "log_freight",
+        "label": "Kargo ücreti",
+        "mean": 0.010495,
+        "std": 0.004228
+      },
+      {
+        "feature": "same_state",
+        "label": "Aynı eyalet",
+        "mean": 0.006027,
+        "std": 0.003931
+      },
+      {
+        "feature": "seller_state",
+        "label": "Satıcı eyaleti",
+        "mean": 0.00412,
+        "std": 0.002118
+      },
+      {
+        "feature": "n_items",
+        "label": "Kalem sayısı",
+        "mean": 0.003607,
+        "std": 0.000841
+      },
+      {
+        "feature": "n_sellers",
+        "label": "Satıcı sayısı",
+        "mean": 0.001748,
+        "std": 0.001518
+      },
+      {
+        "feature": "log_weight",
+        "label": "Ağırlık",
+        "mean": 0.001195,
+        "std": 0.000583
+      },
+      {
+        "feature": "log_price",
+        "label": "Ürün tutarı",
+        "mean": 0.000277,
+        "std": 0.00073
+      },
+      {
+        "feature": "hour",
+        "label": "Saat",
+        "mean": 2.7e-05,
+        "std": 1.2e-05
+      },
+      {
+        "feature": "weekday",
+        "label": "Haftanın günü",
+        "mean": -0.000253,
+        "std": 0.000413
+      },
+      {
+        "feature": "seller_hist_n",
+        "label": "Satıcının geçmiş sipariş sayısı",
+        "mean": -0.008183,
+        "std": 0.001765
+      }
+    ],
+    "deciles": [
+      {
+        "decile": 1,
+        "late": 0.003115,
+        "n": 2568,
+        "review": 4.142857
+      },
+      {
+        "decile": 2,
+        "late": 0.010903,
+        "n": 2568,
+        "review": 4.347826
+      },
+      {
+        "decile": 3,
+        "late": 0.017913,
+        "n": 2568,
+        "review": 4.387021
+      },
+      {
+        "decile": 4,
+        "late": 0.020249,
+        "n": 2568,
+        "review": 4.372802
+      },
+      {
+        "decile": 5,
+        "late": 0.028037,
+        "n": 2568,
+        "review": 4.285379
+      },
+      {
+        "decile": 6,
+        "late": 0.029595,
+        "n": 2568,
+        "review": 4.281679
+      },
+      {
+        "decile": 7,
+        "late": 0.036994,
+        "n": 2568,
+        "review": 4.292759
+      },
+      {
+        "decile": 8,
+        "late": 0.056075,
+        "n": 2568,
+        "review": 4.282362
+      },
+      {
+        "decile": 9,
+        "late": 0.073988,
+        "n": 2568,
+        "review": 4.177161
+      },
+      {
+        "decile": 10,
+        "late": 0.119938,
+        "n": 2568,
+        "review": 4.071541
+      }
+    ]
+  }
+}
